@@ -1,3 +1,4 @@
+import { isDeepStrictEqual } from 'node:util';
 import { describe, expect, it, vi } from 'vitest';
 import { decodeBase64, encodeBase64 } from './base64.ts';
 
@@ -122,6 +123,7 @@ describe('decodeBase64', () => {
     const bytes = Uint8Array.from({ length: 300_001 }, (_, i) => (i * 131) & 0xff);
 
     expect(encodeBase64(bytes)).toBe(Buffer.from(bytes).toString('base64'));
-    expect(decodeBase64(encodeBase64(bytes, true))).toEqual(bytes);
+    // `toEqual` walks 300,001 elements one by one, which can take seconds on a busy CI machine.
+    expect(isDeepStrictEqual(decodeBase64(encodeBase64(bytes, true)), bytes)).toBe(true);
   });
 });

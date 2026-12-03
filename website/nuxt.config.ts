@@ -192,7 +192,7 @@ export default defineNuxtConfig({
     },
     repository: {
       provider: 'github',
-      owner: 'gyenabubakar',
+      owner: 'livething-dev',
       repo: 'livething',
       rootDir: 'website',
     },

@@ -778,8 +778,10 @@ describe('collaboration() on the client', () => {
         }).collab.doc('task-board', 'launch');
         await board.open();
 
+        // Adding to the end of the title keeps the text diff cheap. Replacing "Launch" with
+        // 33 MiB of other text takes seconds in fast-diff alone.
         board.change((d) => {
-          d.title = 'x'.repeat(size);
+          d.title += 'x'.repeat(size);
         });
 
         expect(errors).toMatchObject([

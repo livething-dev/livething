@@ -466,15 +466,16 @@ describe('collaboration() on the server', () => {
       const { engine } = await startServer({ receiveBytes: 64 * 1024 * 1024 });
       const amara = await member(engine, 'u_amara');
 
-      vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'], shouldAdvanceTime: true });
+      // Only the plugin's 60-second wait for the next part counts: the engine's own timers, such
+      // as the presence window, may run during this on a slow machine.
+      const setTimeoutSpy = vi.spyOn(globalThis, 'setTimeout');
       try {
-        const timers = vi.getTimerCount();
         await amara.update('launch', { n: 1, part: [0, 2] }, new Uint8Array(33 * 1024 * 1024));
 
-        // A timer left behind would hold a copy of the part for 60 seconds.
-        expect(vi.getTimerCount()).toBe(timers);
+        // That timer would hold a copy of the part for 60 seconds.
+        expect(setTimeoutSpy.mock.calls.map(([, ms]) => ms)).not.toContain(60_000);
       } finally {
-        vi.useRealTimers();
+        setTimeoutSpy.mockRestore();
       }
 
       expect(amara.errors()).toEqual([expect.objectContaining({ code: 'invalid-message' })]);
