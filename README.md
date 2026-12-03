@@ -6,10 +6,10 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@livething/server"><img src="https://img.shields.io/npm/v/@livething/server/alpha?label=npm&color=f97316" alt="npm version"></a>
-  <a href="https://github.com/gyenabubakar/livething/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/gyenabubakar/livething/ci.yml?branch=main&label=CI" alt="CI status"></a>
+  <a href="https://github.com/livething-dev/livething/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/livething-dev/livething/ci.yml?branch=main&label=CI" alt="CI status"></a>
   <a href="https://bundlephobia.com/package/@livething/client"><img src="https://img.shields.io/bundlephobia/minzip/@livething/client?label=client%20size" alt="client size, minified and gzipped"></a>
   <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white" alt="TypeScript"></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/github/license/gyenabubakar/livething?color=blue" alt="MIT license"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/github/license/livething-dev/livething?color=blue" alt="MIT license"></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
   <a href="https://livething.dev/core/start/quickstart">Quickstart</a> ·
   <a href="https://livething.dev/plugins/collaboration/overview">Collaboration</a> ·
   <a href="https://livething.dev/cloudflare">LiveThing on Cloudflare</a> ·
-  <a href="https://github.com/users/gyenabubakar/projects/4">Roadmap</a>
+  <a href="https://github.com/orgs/livething-dev/projects/1">Roadmap</a>
 </p>
 
 # LiveThing

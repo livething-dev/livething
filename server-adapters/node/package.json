@@ -6,7 +6,7 @@
   "homepage": "https://livething.dev/core/runtimes/adapters/node",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gyenabubakar/livething.git",
+    "url": "git+https://github.com/livething-dev/livething.git",
     "directory": "server-adapters/node"
   },
   "keywords": [

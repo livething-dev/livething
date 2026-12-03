@@ -13,7 +13,7 @@ const columns = computed<FooterColumn[]>(() => [
       },
       {
         label: 'Releases',
-        to: 'https://github.com/gyenabubakar/livething/releases',
+        to: 'https://github.com/livething-dev/livething/releases',
         target: '_blank'
       },
       {
@@ -28,12 +28,12 @@ const columns = computed<FooterColumn[]>(() => [
     children: [
       {
         label: 'GitHub',
-        to: 'https://github.com/gyenabubakar/livething',
+        to: 'https://github.com/livething-dev/livething',
         target: '_blank'
       },
       {
         label: 'Contributing',
-        to: 'https://github.com/gyenabubakar/livething/blob/main/CONTRIBUTING.md',
+        to: 'https://github.com/livething-dev/livething/blob/main/CONTRIBUTING.md',
         target: '_blank'
       }
     ]
@@ -70,7 +70,7 @@ const columns = computed<FooterColumn[]>(() => [
       <UButton
         color="neutral"
         variant="ghost"
-        to="https://github.com/gyenabubakar/livething"
+        to="https://github.com/livething-dev/livething"
         target="_blank"
         icon="i-simple-icons-github"
         size="sm"

@@ -6,7 +6,7 @@
   "homepage": "https://livething.dev/core/core/overview",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gyenabubakar/livething.git",
+    "url": "git+https://github.com/livething-dev/livething.git",
     "directory": "core"
   },
   "keywords": [
