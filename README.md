@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/@livething/server"><img src="https://img.shields.io/npm/v/@livething/server/alpha?label=npm&color=f97316" alt="npm version"></a>
   <a href="https://github.com/livething-dev/livething/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/livething-dev/livething/ci.yml?branch=main&label=CI" alt="CI status"></a>
-  <a href="https://bundlejs.com/?q=%40livething%2Fclient&treeshake=%5B%7B+client%2Cconnect+%7D%5D"><img src="https://deno.bundlejs.com/badge?q=%40livething%2Fclient&treeshake=%5B%7B+client%2Cconnect+%7D%5D" alt="client size, minified and gzipped"></a>
+  <a href="https://bundlejs.com/?q=%40livething%2Fclient&treeshake=%5B%7B+client%2Cconnect%2Creconnection+%7D%5D"><img src="https://deno.bundlejs.com/badge?q=%40livething%2Fclient&treeshake=%5B%7B+client%2Cconnect%2Creconnection+%7D%5D" alt="client size, minified and gzipped"></a>
   <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white" alt="TypeScript"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/github/license/livething-dev/livething?color=blue" alt="MIT license"></a>
 </p>
